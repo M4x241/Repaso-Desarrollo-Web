@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi pagina propia</title>
+</head>
+<body>
+
+    <div class="centrado">
+        <h1>Mi pagina web</h1>
+
+        <div class="navegador">
+            <span class="enlace"> <a href="">Mis hobies</a> </span>
+            <span class="enlace"> <a href="">Mis Comidas</a> </span>
+            <span class="enlace"> <a href="">Mis Peliculas</a> </span>
+            <span class="enlace"> <a href="">Mis Series</a> </span>
+        </div>
+    </div>
+
+    <div class="galeria">
+        <img  style="order: 1;" src="./images/1.png" alt="">
+        <img  style="order: -8;" src="./images/2.png" alt="">
+        <img  style="order: -1;"src="./images/3.png" alt="">
+    </div>
+    
+    
+    <h2  >Mis hobies</h2>
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure illo laudantium eos ad unde doloremque molestiae repellat reprehenderit impedit itaque commodi a quasi maxime soluta tempore quidem, voluptatibus odit expedita?
+    Error vel quibusdam non quam ab voluptates laudantium atque, velit quis fuga, magni consequuntur inventore placeat animi ut. Eius iste necessitatibus architecto cumque fugit accusantium doloribus esse beatae non quidem.
+    <h2 id="comidas">Mis comidas</h2>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus iure hic pariatur. Repellat voluptate ullam dignissimos odio, adipisci cumque et magni fuga, officiis distinctio quod! Dolor distinctio deserunt quae excepturi!
+    Nulla nobis corporis esse facere fuga natus aliquam reprehenderit! Animi exercitationem ipsam vitae repudiandae fugiat, in alias sit, quod et laborum porro consectetur dolorum aliquid harum blanditiis obcaecati. Maxime, quas.
+    Magni quia, neque atque quo aperiam fuga deleniti debitis, eos fugit, alias nihil enim accusantium esse adipisci. Recusandae nobis quam sunt sapiente optio facilis expedita quaerat nam accusamus porro. Deleniti.
+    Eligendi voluptate ad <b>sit</b>  maiores debitis saepe placeat dolores, corrupti unde non distinctio commodi quas. Nihil, quibusdam soluta. Dolore ipsum at deleniti quibusdam enim accusamus perferendis, minima culpa ab.
+    Deleniti dolor facilis perferendis aliquam cumque recusandae temporibus quas, possimus ullam sequi eos repellat earum esse optio doloremque. Facere autem explicabo saepe veniam asperiores laborum quae quaerat. Molestiae, ratione totam.
+    Soluta, dolorem! Enim quo eum impedit? Iure itaque, reiciendis dolores distinctio non saepe cumque quas? Ducimus deleniti doloribus inventore magni enim reiciendis non nihil, commodi in asperiores accusamus nemo. Porro!
+    Son las siguientes:
+    <h2 class="poster">Mi Peliculas favoritas</h2>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Id animi aut soluta veritatis nemo consectetur corrupti error ipsa aperiam sequi repudiandae quod doloribus, accusantium saepe perferendis. Officia quam tenetur unde.
+    Facilis quae, laboriosam tempore perspiciatis nisi cum! Optio ex assumenda sed, repellat illum cum debitis ea laborum sint veritatis labore non facilis dolor necessitatibus voluptates culpa expedita. Odit, omnis. Mollitia!
+    Voluptas totam rerum at earum labore error praesentium non nesciunt nisi. Quae, laboriosam repellat at assumenda atque ratione laborum repudiandae alias quis aliquid itaque et nam sunt? Aspernatur, minima facilis.
+    Voluptate pariatur sequi earum eaque provident sint eum quasi possimus repellendus dolor aperiam dolorem explicabo, exercitationem voluptatibus recusandae distinctio modi sunt non vero nesciunt ratione optio! Ipsam maxime magnam inventore?
+    <h2>Mi Series favoritas</h2>
+
+
+    <br>
+    <ul  class="poster">
+        <li>  <a href="httpss">Mondongo</a> </li>
+        <li>Milaneza</li>
+    </ul>
+
+    <ol>
+        <li>  <a href="httpss">Mondongo</a> </li>
+        <li>Milaneza</li>
+    </ol>
+
+    <a href="./familia.html">Conoce a mi Familia -></a>
+    <br>
+    <a href="./Horarios.html">Conoce mi horario -></a>
+
+    <p>I do <abbr title="Hypertext Markup Language">HTML</abbr></p>
+</body>
+</html>
+
+<style>
+    h1{
+        background-color: crimson;
+        color: rgb(255, 255, 255);
+        width: 250px;
+        /* border: 10px yellow double; */
+        border: 10px;
+        border-color:brown;
+        border-style:dotted;
+    }
+
+    ul{
+        list-style:square;
+        background-color: chocolate;
+        width: 300px;
+        color: blue;
+        font-family:cursive;
+        font-size: 40px;
+    }
+
+    a{
+        font-family: cursive;
+        font-weight:bold;
+        text-decoration:none;
+        color: white;
+    }
+    h2{
+        margin-top: 50px;
+        background-color:cadetblue;
+        border-left: 10px crimson solid;
+        border-bottom: 10px crimson solid;
+        border-right: 10px oldlace solid ;
+        border-top: 10px oldlace solid ;
+    }
+
+    /* punto por delante y luego el nombre para los atributos class */
+    .poster{ 
+        background-color: crimson;
+        color: rgb(255, 255, 255);
+    }
+    /* # por delante y el nombre del id*/
+    #comidas{
+        border-radius: 500px;
+    }
+    .navegador{
+        background-color: rgb(111, 119, 161);
+        width: 50%;
+        height: 30px;
+        display:flex;
+        flex-direction: row;
+        gap: 50px;
+        justify-content:center;
+
+    }
+    .centrado{
+        /* background-color: blue; */
+        width: 100%;
+        height: 150px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    img{
+        width: 80px;
+    }
+
+    .galeria{
+        background-color: blue;
+        display: flex;
+        justify-content: space-around;
+        
+    }
+    .enlace{
+        text-decoration: none;
+        color: white;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    .enlace:hover{
+        background-color: crimson;
+        /* padding: 10px; */
+        border-radius: 400px;
+        
+    }
+
+
+</style>
