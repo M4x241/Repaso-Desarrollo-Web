@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="grillas">
+        <img class="principal" src="../images/1.png" alt="">
+        <!-- <img src="../images/1.png" alt=""> -->
+        <img src="../images/2.png" alt="">
+        <img src="../images/2.png" alt="">
+        <img src="../images/3.png" alt="">
+        <img src="../images/3.png" alt="">
+    </div>
+    
+</body>
+</html>
+
+<style>
+
+    img{
+        border-radius: 40px;
+        width: 150px;
+        border: 2px crimson solid;
+    }
+    .grillas{
+        background-color: brown;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        /* grid */
+        /* grid-template-rows: repeat(3, 1fr);  */
+        /* gap: 20px; */
+    }
+    .principal{
+        grid-column: span 2;
+        background-color: blue;
+        /* width: 100%; */
+    }
+</style>

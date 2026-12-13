@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="padre">
+        <div class="titulo">
+            <img src="../../logo.png" alt="">
+            <h1>UNIVERSIDAD DE SAN FRANCISCO XAVIER</h1>
+        </div>
+        <div class="menu">
+            <button>Inicio</button>
+            <button>Pregunta 2</button>
+            <button>Pregunta 3</button>
+            <button>Pregunta 4</button>
+        </div>
+        <div class="contenido">
+            <h2>PRIMER PARCIAL <br>2-2026</h2>
+        </div>
+        <div class="informacion">
+            <div class="datos">
+                <span>Nombre: Max</span>
+                <br>
+                <span>Carrera: CICO</span>
+                <br>
+                <span>CU: 111-111</span>
+            </div>
+            <div class="datos">
+                <span>
+                    <strong>Tecnologías:</strong> HTML · CSS · PHP · MySQL
+                </span>
+            </div>
+        </div>
+        <div class="footer">
+            <h3>Primer Parcial – Gestión 2-2026 – SIS 256</h3>
+        </div>
+
+    </div>
+    
+</body>
+</html>
+
+
+<style>
+    .padre{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: auto 220px auto;
+        grid-template-areas:
+            "header header header"
+            "sidebar conten info"
+            "sidebar footer footer"
+        ;
+        gap: 10px;
+    }
+    img{
+        width: 60px;
+    }
+    /* hijos y su posicion en el padre en que area */
+    .titulo{
+        grid-area: header;
+        background-color: crimson;
+        text-align: center;
+    }
+    .menu{
+        grid-area: sidebar;
+        background-color: crimson;
+        display: grid ;
+        grid-template-rows: repeat(4,1fr);
+    }
+    button{
+        background-color: orangered;
+        color: white;
+    }
+    .contenido{
+        grid-area: conten;
+        background-color: crimson;
+        text-align: center;
+    }
+    .informacion{
+        grid-area: info;
+        background-color: rgb(255, 255, 255);
+        display: grid;
+        grid-template-rows: repeat(2, 1fr);
+        gap: 10px;
+        
+    }
+    .footer{
+        grid-area: footer;
+        background-color: crimson;
+        text-align: center;
+    }
+
+    .datos{
+        background-color: crimson;
+
+    }
+</style>

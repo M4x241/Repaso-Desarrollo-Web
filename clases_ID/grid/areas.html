@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="contenedor">
+        <header class="header"> 
+            <div class="centrado"></div>
+            <div class="centrado"> <h1>Titulo de la pagina</h1> </div>
+            <div class="centrado"></div>
+        </header>
+        <aside class="sidebar">
+            <button>Boton 1</button>
+            <button>Boton 2</button>
+            <button>Boton 3</button>
+            <button>Boton 4</button>
+        </aside>
+        <main class="content">
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Perferendis iure a maxime ut obcaecati explicabo odio ipsa ullam atque exercitationem, velit in deleniti. Consectetur laborum numquam rem praesentium voluptatibus ea!
+            Odio a molestiae quo temporibus illo consequuntur debitis, autem repellendus, dolorum unde ab, facere nulla accusantium laboriosam placeat laudantium expedita esse nisi eos amet totam doloribus! Officiis explicabo molestiae harum.
+            Cumque atque commodi officia quisquam minus rerum reiciendis at possimus consequatur perferendis. Ad, nobis, sapiente facilis pariatur iure ipsam corrupti consectetur quia est aliquid aspernatur sed cum? Minima, cum sapiente.
+            Dolore, aliquid! Maxime sed adipisci, optio nam minima et exercitationem laborum autem architecto dolorum eum cupiditate distinctio esse fuga ipsum quidem, repellat est facilis mollitia officiis accusamus cumque! Consequuntur, doloremque.
+        </main>
+        <footer class="footer">
+            <img class="imagen" src="../../logo.png" alt="">
+            <img class="imagen" src="../images/1.png" alt="">
+            <ul>
+                <li>contactame 75555</li>
+                <li>direccion Av. German Buch</li>
+                <li>correo de empresa</li>
+            </ul>
+        </footer>
+    </div>
+</body>
+</html>
+<style>
+    .centrado{
+        background-color: crimson;
+        text-align: center;
+    }
+    .contenedor{
+        display: grid;
+        grid-template-columns: 260px 1fr;
+        grid-template-rows: auto 1fr auto;
+        grid-template-areas:
+            "header header"
+            "sidebar main"
+            "footer footer"
+        ;
+        gap: 20px;
+        color: white;
+        
+    }
+    .header{
+        grid-area: header ;
+        background-color: blue;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        padding: 10px;
+    }
+    .sidebar{
+        grid-area: sidebar;
+        background-color: crimson;
+        display: grid;
+        grid-template-columns: 1fr;
+        padding: 50px;
+        gap: 20px
+    }
+    .content{
+        grid-area: main;
+        background-color: crimson;
+        padding: 20px;
+        display: grid;
+    }
+    .footer{
+        grid-area: footer;
+        background-color: crimson;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+
+    }
+
+    @media (max-width:750px){
+         .contenedor{
+            display: grid;
+            grid-template-columns: 1fr;
+            grid-template-areas:
+                "header"
+                "sidebar"
+                "main"
+                "footer"
+            ;
+            
+        }
+         img{
+            width: 300px;
+        }
+        /* .sidebar{
+            display: none;
+        } */
+    }
+    img{
+        width: 30px;
+    }
+
+
+</style>
